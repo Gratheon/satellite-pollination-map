@@ -2,11 +2,10 @@ version: '3.9'
 services:
   satellite-pollination-map:
     build: .
-    command: python /app/server.py
+    command: python /app/proxy.py
     environment:
       ENV_ID: prod
-    ports:
-      - 9500:9500
+      HOST: 127.0.0.1
     volumes:
       - .:/app/
     restart: always
